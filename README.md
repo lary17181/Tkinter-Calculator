@@ -14,7 +14,7 @@ This project was created to practice programming logic, GUI development, and Pyt
 
 ---
 
-## 🛠️ Technologies Used
+## 🛠️ Technologies
 - [Python 3.10+](https://www.python.org/)  
 - [Tkinter](https://docs.python.org/3/library/tkinter.html)
 
